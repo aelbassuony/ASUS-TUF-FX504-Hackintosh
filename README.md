@@ -2,8 +2,6 @@
 
 OpenCore **1.0.8** EFI for the **ASUS TUF Gaming FX504** laptop, running **macOS Tahoe 26.7**, the last macOS release for Intel Macs.
 
-> I'm not a developer. I'm a Senior Sales Engineer who builds his own tools with AI. This is the EFI that runs my own laptop every day. It works well for me, but expect rough edges, and back up your data before you try it.
-
 | | |
 |---|---|
 | **Tested on** | FX504**GE**, i7-8750H, Intel UHD 630, GTX 1050 Ti (switched off), Intel Wireless-AC 9560 |
@@ -43,10 +41,11 @@ OpenCore **1.0.8** EFI for the **ASUS TUF Gaming FX504** laptop, running **macOS
 
 ## Before you start
 
-1. **Generate your own serial numbers.** The serial number, board serial (MLB), UUID and ROM in `config.plist` are placeholders. Use [GenSMBIOS](https://github.com/corpnewt/GenSMBIOS) or `macserial`, model `MacBookPro16,1`, and fill in `PlatformInfo → Generic`. Check the serial is *not* valid on Apple's coverage site.
-2. **BIOS settings:** Secure Boot **off**, Fast Boot **off**, CSM **off**, SATA mode **AHCI**.
-3. **SSD:** Samsung PM981 and Intel 600p drives don't work with macOS. Most other NVMe and SATA SSDs are fine.
-4. **Install over Ethernet** if you can. The Wi-Fi driver is less reliable inside the installer.
+1. **Back up your data.**
+2. **Generate your own serial numbers.** The serial number, board serial (MLB), UUID and ROM in `config.plist` are placeholders. Use [GenSMBIOS](https://github.com/corpnewt/GenSMBIOS) or `macserial`, model `MacBookPro16,1`, and fill in `PlatformInfo → Generic`. Check the serial is *not* valid on Apple's coverage site.
+3. **BIOS settings:** Secure Boot **off**, Fast Boot **off**, CSM **off**, SATA mode **AHCI**.
+4. **SSD:** Samsung PM981 and Intel 600p drives don't work with macOS. Most other NVMe and SATA SSDs are fine.
+5. **Install over Ethernet** if you can. The Wi-Fi driver is less reliable inside the installer.
 
 ## Install, in short
 
