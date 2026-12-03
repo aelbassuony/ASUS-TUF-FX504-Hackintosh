@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/banner.png" alt="ASUS TUF FX504 Hackintosh, macOS Tahoe 26, OpenCore 1.0.8" width="100%"></p>
+
 # ASUS TUF FX504 Hackintosh — OpenCore EFI for macOS Tahoe 26
 
 OpenCore **1.0.8** EFI for the **ASUS TUF Gaming FX504** laptop, running **macOS Tahoe 26.7**, the last macOS release for Intel Macs.
@@ -50,7 +52,7 @@ OpenCore **1.0.8** EFI for the **ASUS TUF Gaming FX504** laptop, running **macOS
 ## Install, in short
 
 1. Make a macOS Tahoe recovery USB ([Dortania guide](https://dortania.github.io/OpenCore-Install-Guide/installer-guide/)). On Windows: `macrecovery.py`, a FAT32 USB stick.
-2. Copy this `EFI` folder to the root of the USB stick.
+2. Download `EFI-FX504-Tahoe.zip` from [Releases](../../releases/latest) (or clone this repo) and copy the `EFI` folder to the root of the USB stick.
 3. Boot the stick (Esc on the ASUS logo), install macOS onto an APFS / GUID drive.
 4. When macOS boots, copy the `EFI` folder to the internal drive's EFI partition so the laptop boots without the stick.
 5. Optional: install the [wake fix](post-install/wake-fix) for Bluetooth and the webcam after sleep.
