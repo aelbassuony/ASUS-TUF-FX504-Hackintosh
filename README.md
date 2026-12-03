@@ -4,8 +4,6 @@
 
 OpenCore **1.0.8** EFI for the **ASUS TUF Gaming FX504** laptop, running **macOS Tahoe 26.7**, the last macOS release for Intel Macs.
 
-<p align="center"><img src="assets/fx504-laptop.png" alt="ASUS TUF Gaming FX504" width="560"></p>
-
 | | |
 |---|---|
 | **Tested on** | FX504**GE**, i7-8750H, Intel UHD 630, GTX 1050 Ti (switched off), Intel Wireless-AC 9560 |
