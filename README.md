@@ -1,5 +1,7 @@
 <p align="center"><img src="assets/banner.png" alt="ASUS TUF FX504 Hackintosh, macOS Tahoe 26, OpenCore 1.0.8" width="100%"></p>
 
+<p align="center"><img src="assets/about-this-mac.jpg" alt="About This Mac showing the Hackintosh laptop's hardware and macOS version" width="70%"></p>
+
 # ASUS TUF FX504 Hackintosh — OpenCore EFI for macOS Tahoe 26
 
 OpenCore **1.0.8** EFI for the **ASUS TUF Gaming FX504** laptop, running **macOS Tahoe 26.7**, the last macOS release for Intel Macs.
